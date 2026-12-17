@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" font-family="Menlo, Consolas, monospace" font-size="17" fill="#cdccce">
+  <title>Aura Soft Dark for Ghostty</title>
+  <rect width="840" height="260" rx="14" fill="#21202e"/>
+  <circle cx="30" cy="27" r="6" fill="#ff6767"/>
+  <circle cx="50" cy="27" r="6" fill="#ffca85"/>
+  <circle cx="70" cy="27" r="6" fill="#61ffca"/>
+  <text x="420" y="32" text-anchor="middle" font-size="14">Ghostty</text>
+  <path d="M0 54H840" stroke="#3d375e"/>
+  <text x="30" y="94"><tspan fill="#61ffca">~/studio</tspan> <tspan fill="#a277ff">(main)</tspan> $ npm test</text>
+  <text x="30" y="132"><tspan fill="#61ffca">PASS</tspan>  palette.test.ts</text>
+  <text x="30" y="162"><tspan fill="#61ffca">PASS</tspan>  contrast.test.ts</text>
+  <text x="30" y="192"><tspan fill="#edecee">12 tests passed</tspan> in <tspan fill="#ffca85">84 ms</tspan></text>
+  <text x="30" y="232"><tspan fill="#61ffca">~/studio</tspan> <tspan fill="#a277ff">(main)</tspan> $ <tspan fill="#adacae">&#9608;</tspan></text>
+</svg>

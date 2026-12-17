@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 304" width="840" height="304" font-family="Menlo, Consolas, monospace" font-size="17" fill="#edecee">
+  <title>Aura Soft Dark for OpenCode</title>
+  <rect width="840" height="304" rx="14" fill="#21202e"/>
+  <rect x="618" y="16" width="206" height="272" rx="6" fill="#262437"/>
+  <text x="30" y="46" fill="#a277ff" font-weight="bold">Palette helper</text>
+  <text x="30" y="81">The default accent is mint.</text>
+  <text x="30" y="126"><tspan fill="#a277ff">function</tspan> <tspan fill="#ffca85">accent</tspan>(theme: <tspan fill="#82e2ff">Theme</tspan>) {</text>
+  <text x="52" y="154"><tspan fill="#a277ff">return</tspan> theme.accent <tspan fill="#a277ff">??</tspan> <tspan fill="#61ffca">"#61ffca"</tspan></text>
+  <text x="30" y="182">}</text>
+  <rect x="24" y="210" width="576" height="72" rx="4" fill="#302c48"/>
+  <path d="M24 210V282" stroke="#a277ff" stroke-width="3"/>
+  <text x="44" y="239">Add a test for the fallback</text>
+  <text x="44" y="266" font-size="14" fill="#a277ff">Build</text>
+  <g font-size="15">
+    <text x="638" y="46" font-weight="bold">OpenCode</text>
+    <text x="638" y="94">Context</text>
+    <text x="638" y="119" fill="#adacae">8% used</text>
+    <text x="638" y="168">Changes</text>
+    <text x="638" y="194" fill="#adacae">palette.ts <tspan fill="#61ffca">+3</tspan> <tspan fill="#ff6767">-1</tspan></text>
+    <text x="638" y="266" fill="#adacae">~/studio</text>
+  </g>
+</svg>
